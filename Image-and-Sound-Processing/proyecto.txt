@@ -1,0 +1,2 @@
+Tenemos el código en un repositorio en github para ver el código acá se encuentra el codigo tambien pero sin la carpeta venv 
+, en el video y documento se dijeron las librerias necesarias  

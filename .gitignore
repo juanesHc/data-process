@@ -1,0 +1,35 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+pip-wheel-metadata/
+
+# =====================
+# Jupyter / Data
+# =====================
+.ipynb_checkpoints/
+data/
+*.csv
+*.parquet
+*.xlsx
+*.json
+*.zip
+
+# =====================
+# Logs / Cache
+# =====================
+*.log
+.cache/
+
+# =====================
+# IDE / OS
+# =====================
+.vscode/
+.idea/
+.DS_Store
