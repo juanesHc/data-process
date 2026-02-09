@@ -3,16 +3,12 @@ import pandas as pd
 import re
 from nltk.corpus import stopwords
 
-#nltk.download('stopwords')
-#nltk.download('punkt')
-#nltk.download('punkt_tab')   
-
 def clean_tweet(text):
-    text = re.sub(r'http\S+', '', text)      # eliminar links
-    text = re.sub(r'@\w+', '', text)         # eliminar menciones
-    text = re.sub(r'#', '', text)            # eliminar hashtags
-    text = re.sub(r'[^A-Za-z\s]', '', text)  # eliminar caracteres no alfabéticos
-    text = text.lower().strip()              # minúsculas y quitar espacios
+    text = re.sub(r'http\S+', '', text)     
+    text = re.sub(r'@\w+', '', text)         
+    text = re.sub(r'#', '', text)            
+    text = re.sub(r'[^A-Za-z\s]', '', text) 
+    text = text.lower().strip()             
     return text
 
 def dataLoad():

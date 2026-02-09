@@ -6,9 +6,8 @@ from tkinter import Tk, filedialog
 
 def selectImage():
 
-    # Create a hidden Tkinter root window
     root = Tk()
-    root.withdraw()  # Hide the small empty Tk window
+    root.withdraw() 
 
     # Open file dialog
     file_path = filedialog.askopenfilename(
@@ -18,7 +17,6 @@ def selectImage():
         ],
     )
 
-    # Destroy the root window to fully close Tkinter
     root.destroy()
 
     return file_path
